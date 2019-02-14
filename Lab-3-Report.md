@@ -51,6 +51,7 @@ Step 5.) Calculate the mystery resistor values given a Voltage input value
 
 **Test Results**
 ![](https://github.com/kfri223/Sp19-Lab3/blob/master/lab3table1.PNG)
+![](https://github.com/kfri223/Sp19-Lab3/blob/master/lab3table2.PNG)
 
 
 **Lab Questions**
