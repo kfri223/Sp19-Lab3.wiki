@@ -62,7 +62,10 @@ Step 5.) Calculate the mystery resistor values given a Voltage input value
 
      I5=I6+I7
       
-2.) None of the branches have the same voltages.
+2.)  Vr8+Vr7=Vr6
+
+     Vr4=Vr5+Vr6
+
       
 3.) There is a difference in voltage in some branches due to the voltage divider rule.
 
