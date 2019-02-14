@@ -57,7 +57,9 @@ Step 5.) Calculate the mystery resistor values given a Voltage input value
 **Lab Questions**
 
 1.)  I1=I2+I5
+
      I4+I2=I5
+
      I5=I6+I7
       
 2.) None of the branches have the same voltages.
