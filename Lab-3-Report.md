@@ -55,6 +55,7 @@ Step 5.) Calculate the mystery resistor values given a Voltage input value
 ![](https://github.com/kfri223/Sp19-Lab3/blob/master/lab3table3.PNG)
 
 **Lab Questions**
+
 1.)  I1=I2+I5
      I4+I2=I5
      I5=I6+I7
