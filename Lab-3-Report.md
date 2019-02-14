@@ -63,7 +63,7 @@ Step 5.) Calculate the mystery resistor values given a Voltage input value
       
 3.) There is a difference in voltage in some branches due to the voltage divider rule.
 
-4-6.)
+4-6.) ![](         Sp19-Lab3/lab3table1.PNG       )
 
 7.) No it will not work because the max allowable current is 1.4*10^-4.
 
