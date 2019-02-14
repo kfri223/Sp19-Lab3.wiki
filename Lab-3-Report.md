@@ -50,7 +50,7 @@ Step 4.)  Identify the correct way the mystery circuit should be built
 Step 5.) Calculate the mystery resistor values given a Voltage input value
 
 **Test Results**
-
+![](https://github.com/kfri223/Sp19-Lab3/blob/master/lab3table1.PNG)
 
 
 **Lab Questions**
